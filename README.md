@@ -4,6 +4,10 @@
 
 [Physical setting and result](science/model.md) · [Derivation](science/result.md) · [Related work](references/README.md)
 
+## [A noisy sweep with an uncertain crossing](science/noisy-sweep.md)
+
+With local replacement noise of rate p and a fixed unknown offset in [−1/8, 1/8], the minimax excitation density scales as p^(1/3). A linear ramp lasting p^(−2/3) attains the order. The [joint analysis](science/noisy-sweep.md) connects this model with [Noisy-Ising-Defect-Floor](https://github.com/GoGoKo699/Noisy-Ising-Defect-Floor).
+
 ## How to study the result
 
 Start with a single pair. Its off-diagonal coupling is twice the sine of momentum. A small momentum means a slow flip, and a field offset moves the crossing without changing that coupling. The main step is to bound how much one pulse can suppress survival across an entire interval of offsets. The final observable uses the actual endpoint eigenstates.
