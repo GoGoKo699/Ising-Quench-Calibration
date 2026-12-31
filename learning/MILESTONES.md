@@ -41,3 +41,7 @@ Use the [proof](../science/result.md) and [finite examples](../verification/READ
 28. **Why can the outer phases be discarded?** Bound changes of eigenstate amplitudes by the total angle outside a compact time interval.
 29. **What sets the multiplier?** Insert the two Pauli coefficients in the full-line crossing formula and integrate.
 30. **How much precision is necessary?** Compare the calibrated floor and the offset-limited optimum at fixed duration.
+
+## Applying the final milestone to [a noisy sweep with an uncertain crossing](../science/noisy-sweep.md)
+
+Use John Watrous, [*The Theory of Quantum Information*, chapter 2](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf) (Cambridge, 2018) for the relation between channels, measurement effects and outcome probabilities. Follow a low-momentum trajectory backwards and check why the same offset prior works for every command. Compare your calculation with the [finite check](../verification/check_noisy_sweep.py).
